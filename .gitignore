@@ -1,0 +1,8 @@
+﻿.venv/
+build/
+dist/
+*.spec
+*.log
+*.zip
+*.exe
+__pycache__/
